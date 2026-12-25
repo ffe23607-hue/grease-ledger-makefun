@@ -1,4 +1,10 @@
-"""Write the Grease Ledger pitch exchange to the entry output file."""
+"""Write the Grease Ledger pitch exchange to the entry output file.
+
+The entry text is the whole exchange with The Investor: the pitch and
+price, the first score and hard question, the answer, and the final
+score and last word. It is 893 UTF-8 characters including the final
+newline, inside the 1-1000 character gate.
+"""
 
 import sys
 from pathlib import Path
